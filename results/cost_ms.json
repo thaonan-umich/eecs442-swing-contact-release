@@ -1,0 +1,34 @@
+{
+  "2d/single": {
+    "ms": 38.7,
+    "relative": 1.0
+  },
+  "3d/single": {
+    "ms": 65.9,
+    "relative": 1.7
+  },
+  "2d/meanpool": {
+    "ms": 169.4,
+    "relative": 4.4
+  },
+  "2d/tcn": {
+    "ms": 169.6,
+    "relative": 4.4
+  },
+  "2d/bigru": {
+    "ms": 169.6,
+    "relative": 4.4
+  },
+  "3d/meanpool": {
+    "ms": 315.3,
+    "relative": 8.1
+  },
+  "3d/tcn": {
+    "ms": 315.5,
+    "relative": 8.1
+  },
+  "3d/bigru": {
+    "ms": 315.5,
+    "relative": 8.1
+  }
+}

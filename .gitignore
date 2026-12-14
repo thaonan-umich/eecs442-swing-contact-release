@@ -1,0 +1,10 @@
+data/
+*.pt
+*.npz
+*.mp4
+*.mov
+*.pkl
+*.pth
+*.env
+.venv/
+__pycache__/
